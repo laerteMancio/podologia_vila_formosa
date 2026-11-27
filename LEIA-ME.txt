@@ -1,8 +1,4 @@
-VERSÃO 3.0 — PRÉVIA
+VERSÃO 4.0 — PRÉVIA
+Identidade original fornecida pela cliente. Recorte apenas da margem da captura, sem alterar a marca. Paleta neutra, bege, dourado e grafite.
 Execute python -m http.server 8000 nesta pasta e abra http://localhost:8000.
-Publicação: raiz estática na Vercel. Todas as páginas têm noindex,follow até aprovação.
-Confirmar domínio, CEP, horários, qualificações, textos de saúde, fotos e assinatura LM.
-Após aprovação: remover noindex, configurar canonical absoluto, sitemap XML, OG URL e imagem, Search Console e consentimento/analytics. Não enviar dados de saúde a ferramentas de análise.
-Blog contém guias, não artigos clínicos revisados.
-
-Identidade V3: logo raster WebP otimizado em três tamanhos, paleta rosa/lavanda/bege/verde pastel/marrom. Imagem de marca gerada, não foto do consultório.
+Publicação: raiz estática na Vercel. Noindex mantido até aprovação. Domínio proposto: podologiavilaformosa.com.br. Confirmar domínio, CEP, horários, qualificações, textos de saúde, fotos e assinatura LM. Após aprovação configurar canonical, sitemap, OG absoluto, Search Console e consentimento/analytics.
