@@ -1,2 +1,8 @@
-PUBLICAÇÃO: importe a pasta em um projeto Vercel estático, sem comando de build. index.html é a entrada. Não há dependências externas.
-ANTES DE PUBLICAR: confirmar CEP e horários; validar descrições e política de privacidade com a profissional; substituir ilustrações por fotos reais autorizadas se disponíveis. A marca gráfica é provisória. Após definir domínio, adicionar canonical, og:url, URL no JSON-LD e sitemap.xml com URLs absolutas; indicar sitemap em robots.txt e enviar ao Search Console. Nenhuma avaliação ou credencial foi inventada. Não há rastreamento instalado. Links WhatsApp, telefone, Instagram e Google Maps dependem dos serviços externos.
+VERSÃO 3.0 — PRÉVIA
+Execute python -m http.server 8000 nesta pasta e abra http://localhost:8000.
+Publicação: raiz estática na Vercel. Todas as páginas têm noindex,follow até aprovação.
+Confirmar domínio, CEP, horários, qualificações, textos de saúde, fotos e assinatura LM.
+Após aprovação: remover noindex, configurar canonical absoluto, sitemap XML, OG URL e imagem, Search Console e consentimento/analytics. Não enviar dados de saúde a ferramentas de análise.
+Blog contém guias, não artigos clínicos revisados.
+
+Identidade V3: logo raster WebP otimizado em três tamanhos, paleta rosa/lavanda/bege/verde pastel/marrom. Imagem de marca gerada, não foto do consultório.
