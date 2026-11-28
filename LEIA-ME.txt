@@ -1,4 +1,6 @@
-VERSÃO 4.0 — PRÉVIA
-Identidade original fornecida pela cliente. Recorte apenas da margem da captura, sem alterar a marca. Paleta neutra, bege, dourado e grafite.
-Execute python -m http.server 8000 nesta pasta e abra http://localhost:8000.
-Publicação: raiz estática na Vercel. Noindex mantido até aprovação. Domínio proposto: podologiavilaformosa.com.br. Confirmar domínio, CEP, horários, qualificações, textos de saúde, fotos e assinatura LM. Após aprovação configurar canonical, sitemap, OG absoluto, Search Console e consentimento/analytics.
+Versão de produção — SEO
+Publicar os arquivos na raiz do projeto Vercel.
+Endereço canônico: https://www.podologiavilaformosa.com.br/
+Sitemap: https://www.podologiavilaformosa.com.br/sitemap.xml
+Após deploy em produção, testar URL publicada no Search Console e solicitar indexação.
+404 mantém noindex. Ao trocar de domínio, atualizar canonical, sitemap, robots.txt e metadados absolutos.
